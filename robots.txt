@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://deshgym.com/sitemap.xml
+Sitemap: https://deshgyms.in/sitemap.xml
